@@ -3,7 +3,7 @@ title: หน้าแรก
 layout: home
 nav_order: 1
 permalink: /
-last_modified_date: 2026-11-21 12:00:00 +0700
+last_modified_date: 2026-12-07 12:00:00 +0700
 ---
 <center>
 <table>
@@ -12,7 +12,7 @@ last_modified_date: 2026-11-21 12:00:00 +0700
 <td style="text-align:center;">
 <h1>อิสราศรม ทิศาปาโมกข์</h1>
 เพื่อความเข้าใจพุทธศาสนาอย่างมีเหตุผล โดย จ. ร. ภัททจักร<br>
-<a href="https://www.facebook.com/disapamokkh" target="_blank"><img src="{{ '/assets/images/facebook-logo.png' | relative_url }}" /></a>
+<a href="https://www.facebook.com/disapamokkh" target="_blank"><img src="{{ '/assets/images/facebook-logo.png' | relative_url }}" /> disapamokkh</a>
 </td>
 <td style="text-align:center;">
 <img src="{{ '/assets/images/disa-logo.png' | relative_url }}" />
@@ -24,7 +24,10 @@ last_modified_date: 2026-11-21 12:00:00 +0700
 
 {: .highlight }
 **หนังสือในโครงการ**<br>
-<a href="https://bhaddacak.github.io/libwis" target="_blank"><img src="https://bhaddacak.github.io/assets/images/libwis-3d.png" /></a> <a href="https://bhaddacak.github.io/bsl" target="_blank"><img src="https://bhaddacak.github.io/assets/images/bsl-3d.png" /></a> <a href="https://bhaddacak.github.io/altdham" target="_blank"><img src="https://bhaddacak.github.io/assets/images/altdham-3d.png" /></a> <a href="https://bhaddacak.github.io/ptrain" target="_blank"><img src="https://bhaddacak.github.io/assets/images/ptrain-3d.png" /></a>
+<a href="https://bhaddacak.github.io/libwis" target="_blank">ปัญญาสู่อิสรภาพ</a> <a href="https://bhaddacak.github.io/bsl" target="_blank">พุทธศาสน์ชาติเดียว</a> <a href="https://bhaddacak.github.io/altdham" target="_blank">ธรรมะทางเลือก</a> <a href="https://bhaddacak.github.io/ptrain" target="_blank">ทางสายปฏิบัติ</a><br>
+<a href="https://bhaddacak.github.io/#thaibooks" target="_blank"><img src="{{ '/assets/images/books_banner.png' | relative_url }}" /></a><br>
+<a href="https://www.facebook.com/disapamokkh" target="_blank"><img src="{{ '/assets/images/sarn_israsom_banner.jpg' | relative_url }}" /></a><br>
+ติดตาม**สาส์นอิสราศรม**ได้ทุกสัปดาห์ที่ <a href="https://www.facebook.com/disapamokkh" target="_blank"><img src="{{ '/assets/images/facebook-logo.png' | relative_url }}" /> disapamokkh</a>
 
 ## จุดประสงค์ของโครงการ
 อิสราศรม ทิศาปาโมกข์เป็นเว็บไซต์เพื่อเผยแพร่ความรู้เกี่ยวกับพุทธศาสนา โดยเน้นให้ความเข้าใจอย่างมีเหตุผล มิใช่เป็นเพียงการส่งต่อความรู้ตามแนวขนบที่สืบต่อกันมา หรือเป็นการยัดเยียดความเชื่อให้อย่างมืดบอด เพื่อให้ผู้ศึกษาอยู่ใต้อำนาจครอบงำของระบบใดระบบหนึ่ง การใช้เหตุผลจึงเป็นอุปกรณ์สำคัญที่สุดที่จะทำให้ผู้ศึกษาเข้าใจพุทธศาสนาอย่างถูกต้องและมีประโยชน์
@@ -36,7 +39,6 @@ last_modified_date: 2026-11-21 12:00:00 +0700
 - [*ความรู้จำเป็นเบื้องต้น*]({{ '/docs/essentials' | relative_url }}) เนื้อหาส่วนนี้จะปูพื้นฐานให้ผู้ศึกษารู้จักการคิดวิเคราะห์อย่างมีเหตุผล โดยจะเน้นในส่วนที่เกี่ยวข้องกับพุทธศาสนา รวมถึงความรู้ที่ควรจะมีเป็นเบื้องต้นก่อนที่จะศึกษาส่วนอื่น ๆ ต่อไป ส่วนนี้สมบูรณ์กว่าส่วนอื่นและมีเนื้อหาไม่มากนัก ควรอ่านทั้งหมดให้ละเอียดด้วยวิจารณญาณ เนื้อหาบางอย่างอาจจะขัดกับความเชื่อที่มีอยู่แล้ว ไม่ต้องยอมรับทั้งหมด เพียงแต่ขอให้พิจารณาด้วยเหตุด้วยผล
 - [*บาลีสำหรับคนรุ่นใหม่*]({{ '/docs/pali' | relative_url }}) ภาษาบาลีมีความสำคัญต่อการศึกษาพุทธศาสนาอย่างมาก แต่การศึกษาบาลีตามแนวขนบนั้นถูกทำให้ยากเกินไปโดยไม่จำเป็น ผู้จัดทำจึงนำเสนอการเรียนภาษาบาลีแนวใหม่ที่จะช่วยให้ผู้ศึกษาเข้าใจและใช้ภาษาได้อย่างรวดเร็ว เนื้อหาส่วนนี้น่าจะมากพอสมควร แต่อาจจะไม่ละเอียดเท่าฉบับภาษาอังกฤษของผู้จัดทำ เป็นการเขียนขึ้นใหม่ด้วยภาษาไทยไม่ได้แปลมาโดยตรง ส่วนนี้จะค่อย ๆ เพิ่มเนื้อหาตามโอกาสและกำลังจะเอื้ออำนวย
 - *ศาสนศึกษาเบื้องต้น* จุดประสงค์หลักของเนื้อหาส่วนนี้คือ สร้างความเข้าใจในศาสนาอย่างเป็นวิทยาศาสตร์ ความรู้ในส่วนนี้เทียบได้กับพื้นฐานที่สอนกันในหลักสูตร religious studies แต่ไม่ได้นำมาเสนอทุกเรื่อง เป็นเพียงบางส่วนที่เห็นว่าสำคัญและจำเป็นต่อความเข้าใจที่ผู้ศึกษาเกี่ยวกับศาสนาในยุคปัจจุบันจะต้องรู้ เนื้อหาส่วนนี้อยู่ในแผนและจะเพิ่มเข้ามาเมื่อพื้นฐานหลักสูตรภาษาบาลีได้วางไว้แล้วอย่างดี
-- *บทความเชิงวิพากษ์* ส่วนนี้เป็นตัวอย่างผลผลิตที่ได้จากการศึกษาของผู้จัดทำ หรืออาจจะเป็นงานเขียนที่ไม่สามารถจัดอยู่ในกลุ่มที่กล่าวมาแล้วข้างต้น
 - [*หนังสือ*](https://bhaddacak.github.io/#thaibooks){:target="\_blank"} ช่วงปลายปี 2569 ทางโครงการได้ทำหนังสือขึ้นมาเผยแพร่ โดยทำต้นฉบับให้คนทั่วไปนำไปอ่านและพิมพ์เองได้ ในหนังสือเหล่านี้อาจจะมีเนื้อหาบางส่วนที่นำความรู้จากที่นี่ไปขยายความ โดยเฉพาะที่เกี่ยวข้องกับการปฏิบัติและหลักการทั่วไป ผู้สนใจควรจะศึกษาจากหนังสือก่อนเพราะบางเล่มมีเนื้อหาที่อ่านเข้าใจง่าย
 
 ## ข้อที่พึงทราบเบื้องต้น
